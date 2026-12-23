@@ -51,8 +51,8 @@ x_test = x_test.astype("float32") / 255.0
 Çalıştır: `.venv\Scripts\python main.py` (macOS/Linux: `.venv/bin/python main.py`)
 
 ## Kontrol
-- [ ] Boyutlar (60000, 28, 28) ve (10000, 28, 28)
-- [ ] `sonuclar/ornek_goruntuler.png` 5 etiketli görüntü içeriyor
+- [x] Boyutlar (60000, 28, 28) ve (10000, 28, 28)
+- [x] `sonuclar/ornek_goruntuler.png` 5 etiketli görüntü içeriyor
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):
