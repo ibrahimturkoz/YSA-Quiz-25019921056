@@ -42,3 +42,16 @@ goruntu_kaydet(x_egitim[:5], [f"Etiket: {e}" for e in y_egitim[:5]],
 # Normalizasyon: 0-255 aralığı 0-1 aralığına çekilir
 x_egitim = x_egitim.astype("float32") / 255.0
 x_test = x_test.astype("float32") / 255.0
+
+# AŞAMA 2: Model
+model = tf.keras.Sequential([
+    tf.keras.layers.Input(shape=(28, 28)),
+    tf.keras.layers.Flatten(),
+    tf.keras.layers.Dense(128, activation="relu"),
+    tf.keras.layers.Dense(64, activation="relu"),
+    tf.keras.layers.Dense(10, activation="softmax"),
+])
+tampon = io.StringIO()
+model.summary(print_fn=lambda satir, **_: tampon.write(satir + "\n"))
+yaz(tampon.getvalue())
+

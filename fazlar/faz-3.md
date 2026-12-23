@@ -18,8 +18,8 @@ yaz(tampon.getvalue())
 Çalıştır: `.venv\Scripts\python main.py` (macOS/Linux: `.venv/bin/python main.py`)
 
 ## Kontrol
-- [ ] Mimari yazdırıldı
-- [ ] Toplam parametre 109.386
+- [x] Mimari yazdırıldı
+- [x] Toplam parametre 109.386
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):
