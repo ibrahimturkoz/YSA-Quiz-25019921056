@@ -72,9 +72,9 @@ Dropout eklenebilir, epoch sayısı erken durdurma ile ayarlanabilir ve
 ~~~
 
 ## Kontrol
-- [ ] README içinde `<...>` kalmadı
-- [ ] Sayılar `sonuclar.txt` ile aynı
-- [ ] Cevaplar öğrenci tarafından gözden geçirildi
+- [x] README içinde `<...>` kalmadı
+- [x] Sayılar `sonuclar.txt` ile aynı
+- [x] Cevaplar öğrenci tarafından gözden geçirildi
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):
