@@ -38,9 +38,9 @@ goruntu_kaydet(x_test[secilen],
 Çalıştır: `.venv\Scripts\python main.py` (macOS/Linux: `.venv/bin/python main.py`)
 
 ## Kontrol
-- [ ] Test kaybı ve doğruluğu yazdırıldı
-- [ ] `sonuclar/` içinde 4 PNG ve `sonuclar.txt` var
-- [ ] Test doğruluğu %95 altındaysa kod kontrol edildi
+- [x] Test kaybı ve doğruluğu yazdırıldı
+- [x] `sonuclar/` içinde 4 PNG ve `sonuclar.txt` var
+- [x] Test doğruluğu %95 altındaysa kod kontrol edildi
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):

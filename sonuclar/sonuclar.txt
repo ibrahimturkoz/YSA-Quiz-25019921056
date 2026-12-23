@@ -1,0 +1,31 @@
+Eğitim verisi: (60000, 28, 28), etiketler: (60000,)
+Test verisi: (10000, 28, 28), etiketler: (10000,)
+Model: "sequential"
+┌─────────────────────────────────┬────────────────────────┬───────────────┐
+│ Layer (type)                    │ Output Shape           │       Param # │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 784)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 128)            │       100,480 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 64)             │         8,256 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 10)             │           650 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 109,386 (427.29 KB)
+ Trainable params: 109,386 (427.29 KB)
+ Non-trainable params: 0 (0.00 B)
+
+
+Epoch 1: kayıp=0.2750, doğruluk=0.9208
+Epoch 2: kayıp=0.1156, doğruluk=0.9650
+Epoch 3: kayıp=0.0795, doğruluk=0.9761
+Epoch 4: kayıp=0.0587, doğruluk=0.9822
+Epoch 5: kayıp=0.0449, doğruluk=0.9867
+Test kaybı: 0.0791
+Test doğruluğu: %97.57
+Test #7737: gerçek=0, tahmin=0, olasılık=%100.0
+Test #4388: gerçek=6, tahmin=6, olasılık=%100.0
+Test #6544: gerçek=5, tahmin=5, olasılık=%99.1
+Test #892: gerçek=2, tahmin=2, olasılık=%100.0
+Test #4330: gerçek=5, tahmin=5, olasılık=%98.0
