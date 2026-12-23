@@ -17,7 +17,7 @@ python -m venv .venv
 macOS/Linux: `.venv/bin/python`.
 
 ## Kontrol
-- [ ] Kurulum hatasız tamamlandı
+- [x] Kurulum hatasız tamamlandı
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):
