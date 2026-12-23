@@ -7,8 +7,8 @@ Süre: 48-55 dk
 4. Kullanıcı **repo** bağlantısını (profil değil) Google Classroom'a gönderir.
 
 ## Kontrol
-- [ ] Repo gizli sekmede açılıyor
-- [ ] README ve grafikler görünüyor
+- [x] Repo gizli sekmede açılıyor
+- [x] README ve grafikler görünüyor
 - [ ] Bağlantı Classroom'a gönderildi
 
 ## Kapanış
