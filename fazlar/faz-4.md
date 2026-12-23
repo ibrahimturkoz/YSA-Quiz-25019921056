@@ -15,8 +15,8 @@ for i, (kayip, dogruluk) in enumerate(
 Çalıştır: `.venv\Scripts\python main.py` (macOS/Linux: `.venv/bin/python main.py`)
 
 ## Kontrol
-- [ ] 5 epoch tamamlandı
-- [ ] Her epoch 938 iterasyon
+- [x] 5 epoch tamamlandı
+- [x] Her epoch 938 iterasyon
 
 ## Kapanış
 Kontroller geçince kutuları `[x]` yap, sonra (push için onay iste):

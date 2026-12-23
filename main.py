@@ -55,3 +55,13 @@ tampon = io.StringIO()
 model.summary(print_fn=lambda satir, **_: tampon.write(satir + "\n"))
 yaz(tampon.getvalue())
 
+# AŞAMA 3: Eğitim
+model.compile(optimizer="adam",
+              loss="sparse_categorical_crossentropy",
+              metrics=["accuracy"])
+gecmis = model.fit(x_egitim, y_egitim, epochs=5, batch_size=64, verbose=2)
+for i, (kayip, dogruluk) in enumerate(
+        zip(gecmis.history["loss"], gecmis.history["accuracy"]), 1):
+    yaz(f"Epoch {i}: kayıp={kayip:.4f}, doğruluk={dogruluk:.4f}")
+
+
